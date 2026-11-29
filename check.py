@@ -9,7 +9,13 @@ if sys.version_info < (3, 10):
 try:
     from wndsn_tycho import Tycho, TychoHTTPError
 except ImportError:
-    sys.exit("The package wndsn-tycho is missing. Install it with:  pip install wndsn-tycho")
+    sys.exit(
+        "The package wndsn-tycho is missing here. Install it in a virtual environment:\n"
+        "    python3 -m venv .venv\n"
+        "    source .venv/bin/activate        (Windows: .venv\\Scripts\\activate)\n"
+        "    python -m pip install wndsn-tycho\n"
+        "If you installed it before, activate the environment again in this terminal."
+    )
 
 try:
     mast = Tycho().range(size=4.5, alpha=2)
