@@ -1,0 +1,7 @@
+# Only the starter's own files; everything you make here stays out.
+/*
+!/.gitignore
+!/.devcontainer/
+!/README.md
+!/check.py
+!/LICENSE
