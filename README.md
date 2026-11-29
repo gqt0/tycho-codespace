@@ -1,6 +1,6 @@
 # Tycho in Python, in a Codespace
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/gqt0/tycho-codespace)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/gqt0/tycho-codespaces)
 
 No Python on your computer? This repository gives you a ready workspace in the browser for the Wndsn mini-courses on [Tycho](https://tycho.wndsn.com/) in Python. A GitHub account is all you need. The Codespace comes with Python 3.12 and the package [`wndsn-tycho`](https://pypi.org/project/wndsn-tycho/) installed.
 
