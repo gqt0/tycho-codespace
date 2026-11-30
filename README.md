@@ -4,8 +4,6 @@
 
 No Python on your computer? This repository gives you a ready workspace in the browser for the Wndsn mini-courses on [Tycho](https://tycho.wndsn.com/) in Python. A GitHub account is all you need. The Codespace comes with Python 3.12 and the package [`wndsn-tycho`](https://pypi.org/project/wndsn-tycho/) installed.
 
-> **Note (November 2026):** Tycho does not answer requests from Codespaces at the moment. The web host's bot protection stops requests from cloud addresses, so `check.py` ends with "HTTP 403". Until this is fixed, please use Python on a computer of your own for the courses.
-
 *Deutsch: siehe unten.*
 
 ## Start
@@ -36,8 +34,6 @@ No Python on your computer? This repository gives you a ready workspace in the b
 ## Deutsch: Tycho in Python, in einem Codespace
 
 Kein Python auf Ihrem Rechner? Dieses Repository gibt Ihnen eine fertige Arbeitsumgebung im Browser für die Wndsn-Minikurse zu [Tycho](https://tycho.wndsn.com/) in Python. Sie brauchen nur ein GitHub-Konto. Der Codespace bringt Python 3.12 und das Paket [`wndsn-tycho`](https://pypi.org/project/wndsn-tycho/) schon mit.
-
-> **Hinweis (November 2026):** Tycho beantwortet zurzeit keine Anfragen aus Codespaces. Der Bot-Schutz des Webhosters hält Anfragen von Cloud-Adressen auf, daher endet `check.py` mit „HTTP 403“. Bis das behoben ist, nutzen Sie für die Kurse bitte Python auf einem eigenen Rechner.
 
 ### Start
 
